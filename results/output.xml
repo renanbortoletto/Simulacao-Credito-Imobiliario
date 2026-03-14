@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2 (Python 3.13.2 on darwin)" generated="2026-03-12T17:51:10.531341" rpa="false" schemaversion="5">
+<suite id="s1" name="Simulacao Credito Imobiliario" source="/Users/renanbortoletto/Downloads/Simulacao Credito Imobiliario">
+<suite id="s1-s1" name="Sim cred imob" source="/Users/renanbortoletto/Downloads/Simulacao Credito Imobiliario/Sim cred imob">
+<suite id="s1-s1-s1" name="TestCase" source="/Users/renanbortoletto/Downloads/Simulacao Credito Imobiliario/Sim cred imob/TestCase.robot">
+<test id="s1-s1-s1-t1" name="Teste de Simulação de Crédito Imobiliário" line="8">
+<kw name="Dado que acessei o site mobills" owner="BDDpt-br" source_name="Dado ${keyword}">
+<kw name="Run Keyword" owner="BuiltIn">
+<kw name="que acessei o site mobills" owner="ResourceBDD">
+<kw name="Start Video Recording" owner="ScreenCapLibrary">
+<msg time="2026-03-12T17:51:13.276401" level="INFO">Automatically setting a fps of 6.0</msg>
+<doc>Starts the recording of a video in the background with the specified ``name``.
+The recording can be stopped by calling the `Stop Video Recording` keyword.</doc>
+<status status="PASS" start="2026-03-12T17:51:11.041419" elapsed="2.235468"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:13.277370" level="INFO">Opening browser 'Firefox' to base url 'https://www.mobills.com.br/calculadoras/simulador-de-financiamento-imobiliario/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-12T17:51:13.277101" elapsed="3.587634"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-12T17:51:16.865152" elapsed="0.610212"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:17.641960" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="evidencias/inicio_simulacao.png"&gt;&lt;img src="evidencias/inicio_simulacao.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${EVIDENCIA_PATH}inicio_simulacao.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.475859" elapsed="0.166487"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:11.041284" elapsed="6.601226"/>
+</kw>
+<arg>${keyword}</arg>
+<doc>Executes the given keyword with the given arguments.</doc>
+<status status="PASS" start="2026-03-12T17:51:11.041047" elapsed="6.601536"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:11.040493" elapsed="6.602174"/>
+</kw>
+<kw name="Quando inseri informacoes da simulacao" owner="BDDpt-br" source_name="Quando ${keyword}">
+<kw name="Run Keyword" owner="BuiltIn">
+<kw name="inseri informacoes da simulacao" owner="ResourceBDD">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:17.645829" level="INFO">Typing text '10000' into text field 'id=entryInput'.</msg>
+<arg>id=entryInput</arg>
+<arg>${ENTRADA}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.645048" elapsed="0.057065"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:17.703544" level="INFO">Typing text '10' into text field 'id=interestInput'.</msg>
+<arg>id=interestInput</arg>
+<arg>${TAXA_JUROS}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.702475" elapsed="0.036074"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:17.739159" level="INFO">Typing text '300000' into text field 'id=valueInput'.</msg>
+<arg>id=valueInput</arg>
+<arg>${VALOR_IMOVEL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.738755" elapsed="0.023447"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:17.762595" level="INFO">Typing text '360' into text field 'id=nParcelInput'.</msg>
+<arg>id=nParcelInput</arg>
+<arg>${PRAZO}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.762377" elapsed="0.013226"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:17.916883" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="evidencias/preenchimento_campos.png"&gt;&lt;img src="evidencias/preenchimento_campos.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${EVIDENCIA_PATH}preenchimento_campos.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.775832" elapsed="0.141220"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:17.644654" elapsed="0.272506"/>
+</kw>
+<arg>${keyword}</arg>
+<doc>Executes the given keyword with the given arguments.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.643890" elapsed="0.273324"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:17.643176" elapsed="0.274092"/>
+</kw>
+<kw name="Entao verifiquei o valor final da simulacao" owner="BDDpt-br" source_name="Entao ${keyword}">
+<kw name="Run Keyword" owner="BuiltIn">
+<kw name="verifiquei o valor final da simulacao" owner="ResourceBDD">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${btn_cookie}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.918122" elapsed="0.009257"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:17.927753" level="INFO">Clicking element 'cookie-consent'.</msg>
+<arg>${btn_cookie}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.927554" elapsed="0.070655"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_CALCULAR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.998529" elapsed="0.011090"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:18.010070" level="INFO">Clicking button 'btnSend'.</msg>
+<arg>${BTN_CALCULAR}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-12T17:51:18.009813" elapsed="0.941109"/>
+</kw>
+<kw name="Run Keyword" owner="BuiltIn">
+<kw name="Verifica se o ADS está presente antes de tentar clicar" owner="Resource">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:29.214868" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-12T17:51:29.215175" level="FAIL">Element 'close_button_icon' not visible after 10 seconds.</msg>
+<arg>${ADS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-03-12T17:51:18.951904" elapsed="10.269551">Element 'close_button_icon' not visible after 10 seconds.</status>
+</kw>
+<msg time="2026-03-12T17:51:29.221614" level="INFO">${ads_existe} = False</msg>
+<var>${ads_existe}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${ADS}</arg>
+<arg>10s</arg>
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-03-12T17:51:18.951771" elapsed="10.269892"/>
+</kw>
+<if>
+<branch type="IF" condition="${ads_existe}">
+<kw name="Sleep" owner="BuiltIn">
+<arg>17s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-03-12T17:51:29.221966" elapsed="0.000052"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${ADS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-03-12T17:51:29.222151" elapsed="0.000083"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>"Elemento encontrado e clicado."</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-03-12T17:51:29.222358" elapsed="0.000042"/>
+</kw>
+<status status="NOT RUN" start="2026-03-12T17:51:29.221801" elapsed="0.000633"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-03-12T17:51:29.222638" level="INFO">"Elemento não encontrado, continuando o teste..."</msg>
+<arg>"Elemento não encontrado, continuando o teste..."</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-03-12T17:51:29.222531" elapsed="0.000157"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:29.222467" elapsed="0.000260"/>
+</branch>
+<status status="PASS" start="2026-03-12T17:51:29.221772" elapsed="0.000977"/>
+</if>
+<status status="PASS" start="2026-03-12T17:51:18.951547" elapsed="10.271232"/>
+</kw>
+<arg>Verifica se o ADS está presente antes de tentar clicar</arg>
+<doc>Executes the given keyword with the given arguments.</doc>
+<status status="PASS" start="2026-03-12T17:51:18.951147" elapsed="10.271678"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:29.383869" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="evidencias/resultado_simulacao.png"&gt;&lt;img src="evidencias/resultado_simulacao.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${EVIDENCIA_PATH}resultado_simulacao.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-03-12T17:51:29.222896" elapsed="0.161123"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:29.392050" level="INFO">${mensagem} = R$ 104.400,00</msg>
+<var>${mensagem}</var>
+<arg>id=totPagar</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-12T17:51:29.384176" elapsed="0.007971"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${mensagem}</arg>
+<arg>R$ 104.400,00</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-03-12T17:51:29.392312" elapsed="0.000278"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:17.917930" elapsed="11.474740"/>
+</kw>
+<arg>${keyword}</arg>
+<doc>Executes the given keyword with the given arguments.</doc>
+<status status="PASS" start="2026-03-12T17:51:17.917728" elapsed="11.475009"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:17.917513" elapsed="11.475289"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:11.038688" elapsed="18.354489"/>
+</test>
+<kw name="Fechar navegador" owner="Resource" type="TEARDOWN">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-03-12T17:51:29.559565" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="evidencias/erro.pn"&gt;&lt;img src="evidencias/erro.pn" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-12T17:51:29.559711" level="INFO">/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/selenium/webdriver/remote/webdriver.py:984: UserWarning: name used for saved screenshot does not match file type. It should end with a `.png` extension
+  return self.get_screenshot_as_file(filename)</msg>
+<arg>${EVIDENCIA_PATH}erro.pn</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-03-12T17:51:29.396767" elapsed="0.163187"/>
+</kw>
+<kw name="Stop All Video Recordings" owner="ScreenCapLibrary">
+<msg time="2026-03-12T17:51:29.607462" level="INFO" html="true">&lt;a href="recording_1.webm"&gt;&lt;video width="800px" autoplay&gt;&lt;source src="recording_1.webm" type="video/webm"&gt;&lt;/video&gt;&lt;/a&gt;</msg>
+<doc>Stops all the video recordings and generates the files in WebM format. If ``embed`` argument
+was set to ``True`` the videos will be displayed in the log file.</doc>
+<status status="PASS" start="2026-03-12T17:51:29.560115" elapsed="0.047628"/>
+</kw>
+<kw name="Remove File" owner="OperatingSystem">
+<msg time="2026-03-12T17:51:29.608476" level="INFO" html="true">File '&lt;a href="file:///Users/renanbortoletto/Downloads/Simulacao Credito Imobiliario/selenium-screenshot_1.jpg"&gt;/Users/renanbortoletto/Downloads/Simulacao Credito Imobiliario/selenium-screenshot_1.jpg&lt;/a&gt;' does not exist.</msg>
+<arg>selenium-screenshot_1.jpg</arg>
+<doc>Removes a file with the given path.</doc>
+<status status="PASS" start="2026-03-12T17:51:29.608073" elapsed="0.000493"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-12T17:51:29.608685" elapsed="20.504454"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:29.396561" elapsed="20.716689"/>
+</kw>
+<status status="PASS" start="2026-03-12T17:51:10.545171" elapsed="39.568125"/>
+</suite>
+<status status="PASS" start="2026-03-12T17:51:10.544032" elapsed="39.571260"/>
+</suite>
+<status status="PASS" start="2026-03-12T17:51:10.533404" elapsed="39.583117"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Simulacao Credito Imobiliario" id="s1" pass="1" fail="0" skip="0">Simulacao Credito Imobiliario</stat>
+<stat name="Sim cred imob" id="s1-s1" pass="1" fail="0" skip="0">Simulacao Credito Imobiliario.Sim cred imob</stat>
+<stat name="TestCase" id="s1-s1-s1" pass="1" fail="0" skip="0">Simulacao Credito Imobiliario.Sim cred imob.TestCase</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-03-12T17:51:10.649187" level="ERROR">Error in file '/Users/renanbortoletto/Downloads/Simulacao Credito Imobiliario/Sim cred imob/TestCase.robot' on line 5: Setting 'Suite Teardown' is not allowed in resource file.</msg>
+<msg time="2026-03-12T17:51:10.651685" level="ERROR">Error in file '/Users/renanbortoletto/Downloads/Simulacao Credito Imobiliario/Sim cred imob/Resource.robot' on line 6: Error in file '/Users/renanbortoletto/Downloads/Simulacao Credito Imobiliario/Sim cred imob/TestCase.robot' on line 7: Resource file with 'Test Cases' section is invalid.</msg>
+</errors>
+</robot>

@@ -1,0 +1,101 @@
+1773348673404	geckodriver	INFO	Listening on 127.0.0.1:52680
+1773348673417	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... s" "localhost" "-foreground" "-no-remote" "-profile" "/var/folders/qg/cv6pp1wd0_j4b_1dr89dhy1h0000gn/T/rust_mozprofiletyYKqy"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+1773348673795	Marionette	INFO	Marionette enabled
+2026-03-12 20:51:13.902 Firefox GPU Helper[20121:209580] Failure on line 687 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+1773348673978	Marionette	INFO	Listening on port 52686
+2026-03-12 20:51:13.984 Firefox GPU Helper[20121:209580] Error received in message reply handler: Connection invalid
+2026-03-12 20:51:13.984 Firefox GPU Helper[20121:209593] Connection Invalid error for service com.apple.hiservices-xpcservice.
+WebDriver BiDi listening on ws://127.0.0.1:52681
+Read port: 52686
+1773348674105	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
+JavaScript error: https://www.mobills.com.br/calculadoras/simulador-de-financiamento-imobiliario/, line 139: ReferenceError: wp is not defined
+JavaScript error: https://www.mobills.com.br/calculadoras/simulador-de-financiamento-imobiliario/, line 147: ReferenceError: wp is not defined
+JavaScript error: https://www.mobills.com.br/calculadoras/simulador-de-financiamento-imobiliario/, line 168: ReferenceError: importScripts is not defined
+JavaScript error: https://www.mobills.com.br/blog/wp-content/cache/min/1/blog/wp-content/themes/mobills-blog/calculadoras/js/calculadora-financiamento-imovel/submit.js?ver=1749574203, line 1: ReferenceError: actionsBtnClean is not defined
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js, line 2520: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js, line 2520: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js, line 2520: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval, line 2520: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval line 2520 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval, line 2520: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval, line 2520: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval line 2520 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval line 2520 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js, line 6245: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js, line 6245: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js, line 6245: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval, line 6245: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval line 6245 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval, line 6245: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval, line 6245: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval line 6245 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript warning: https://pagead2.googlesyndication.com/bg/osCXNe5i45gWPQUMuoAsFHMlq7zmbAnytvj9ht3WrxI.js line 2 > eval line 6245 > eval line 1 > eval line 1 > eval, line 1: unreachable code after return statement
+JavaScript error: resource://gre/actors/PictureInPictureChild.sys.mjs, line 642: TypeError: MutationObserver.observe: Argument 1 is not an object.
+JavaScript error: https://www.mobills.com.br/calculadoras/simulador-de-financiamento-imobiliario/resultado/?valor=3000&entrada=100&juros=10&periodo=360&tipo=price, line 163: ReferenceError: wp is not defined
+JavaScript error: https://www.mobills.com.br/calculadoras/simulador-de-financiamento-imobiliario/resultado/?valor=3000&entrada=100&juros=10&periodo=360&tipo=price, line 171: ReferenceError: wp is not defined
+JavaScript error: https://www.mobills.com.br/calculadoras/simulador-de-financiamento-imobiliario/resultado/?valor=3000&entrada=100&juros=10&periodo=360&tipo=price, line 192: ReferenceError: importScripts is not defined
+JavaScript warning: https://gum.criteo.com/syncframe?origin=publishertagids&topUrl=www.mobills.com.br&gdpr=0&gdpr_consent=#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22mobills.com.br%22,%22topUrl%22:%22www.mobills.com.br%22,%22version%22:163,%22origin%22:%22publishertagids%22,%22requestId%22:%220.969496550660725%22}, line 13: Script terminated by timeout at:
+u.prototype.flushEventQueue@https://gum.criteo.com/syncframe?origin=publishertagids&topUrl=www.mobills.com.br&gdpr=0&gdpr_consent=#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22mobills.com.br%22,%22topUrl%22:%22www.mobills.com.br%22,%22version%22:163,%22origin%22:%22publishertagids%22,%22requestId%22:%220.969496550660725%22}:13:3137
+u/<@https://gum.criteo.com/syncframe?origin=publishertagids&topUrl=www.mobills.com.br&gdpr=0&gdpr_consent=#{%22bundle%22:{%22origin%22:0},%22optout%22:{%22value%22:false,%22origin%22:0},%22tld%22:%22mobills.com.br%22,%22topUrl%22:%22www.mobills.com.br%22,%22version%22:163,%22origin%22:%22publishertagids%22,%22requestId%22:%220.969496550660725%22}:13:3642
+
+JavaScript warning: https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js, line 4: Script terminated by timeout at:
+x@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:4:383
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:85:957
+bd.prototype.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:91:1293
+qc.prototype.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:83:218
+n.ie@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:82:756
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:82:523
+Mh/c/</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:146:321
+Ua@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:51:339
+Pa.prototype.flush@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:51:127
+Ta@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:50:483
+Mh/c/</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:146:293
+qc.prototype.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:83:218
+n.ie@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:82:756
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:82:523
+qg/</</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:123:515
+Oa.prototype.yc/<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:50:315
+qg/</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:123:524
+qc.prototype.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:83:218
+n.ie@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:82:756
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:82:523
+qg/</</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:123:515
+Oa.prototype.yc/<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:50:315
+qg/</</<@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:123:524
+qc.prototype.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:83:218
+n.ie@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:82:756
+n.next@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:82:523
+h@https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js:95:477
+
+JavaScript error: about:srcdoc line 201 > injectedScript, line 81: TypeError: can't access property "getHighEntropyValues", navigator.userAgentData is undefined
+1773348689611	Marionette	INFO	Stopped listening on port 52686
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+console.error: services.settings: 
+Object
+  - prototype Object
+    - columnNumber = 11
+    - data = null
+    - filename = resource://gre/modules/ServiceRequest.sys.mjs
+    - lineNumber = 126
+    - location = {"name":"open","filename":"resource://gre/modules/ServiceRequest.sys.mjs","sourceId":25,"lineNumber":126,"columnNumber":11,"asyncCause":null,"asyncCaller":null,"caller":{"filename":"resource://services-settings/Utils.sys.mjs","name":"fetch/<","sourceId":24,"lineNumber":273,"columnNumber":15,"asyncCause":null,"asyncCaller":null,"caller":{"filename":"resource://services-settings/Utils.sys.mjs","name":"fetch","sourceId":24,"lineNumber":224,"columnNumber":12,"asyncCause":null,"asyncCaller":null,"caller":{"filename":"resource://services-settings/Utils.sys.mjs","name":"fetchLatestChanges","sourceId":24,"lineNumber":435,"columnNumber":34,"asyncCause":null,"asyncCaller":null,"caller":{"filename":"resource://services-settings/RemoteSettingsClient.sys.mjs","name":"sync","sourceId":22,"lineNumber":658,"columnNumber":42,"asyncCause":null,"asyncCaller":null,"caller":{"filename":"resource://services-settings/RemoteSettingsClient.sys.mjs","name":"get/this._importingPromise<","sourceId":22,"lineNumber":496,"columnNumber":28,"asyncCause":null,"asyncCaller":null,"caller":null,"formattedStack":"get/this._importingPromise<@resource://services-settings/RemoteSettingsClient.sys.mjs:496:28\n","nativeSavedFrame":{}},"formattedStack":"sync@resource://services-settings/RemoteSettingsClient.sys.mjs:658:42\nget/this._importingPromise<@resource://services-settings/RemoteSettingsClient.sys.mjs:496:28\n","nativeSavedFrame":{}},"formattedStack":"fetchLatestChanges@resource://services-settings/Utils.sys.mjs:435:34\nsync@resource://services-settings/RemoteSettingsClient.sys.mjs:658:42\nget/this._importingPromise<@resource://services-settings/RemoteSettingsClient.sys.mjs:496:28\n","nativeSavedFrame":{}},"formattedStack":"fetch@resource://services-settings/Utils.sys.mjs:224:12\nfetchLatestChanges@resource://services-settings/Utils.sys.mjs:435:34\nsync@resource://services-settings/RemoteSettingsClient.sys.mjs:658:42\nget/this._importingPromise<@resource://services-settings/RemoteSettingsClient.sys.mjs:496:28\n","nativeSavedFrame":{}},"formattedStack":"fetch/<@resource://services-settings/Utils.sys.mjs:273:15\nfetch@resource://services-settings/Utils.sys.mjs:224:12\nfetchLatestChanges@resource://services-settings/Utils.sys.mjs:435:34\nsync@resource://services-settings/RemoteSettingsClient.sys.mjs:658:42\nget/this._importingPromise<@resource://services-settings/RemoteSettingsClient.sys.mjs:496:28\n","nativeSavedFrame":{}},"formattedStack":"open@resource://gre/modules/ServiceRequest.sys.mjs:126:11\nfetch/<@resource://services-settings/Utils.sys.mjs:273:15\nfetch@resource://services-settings/Utils.sys.mjs:224:12\nfetchLatestChanges@resource://services-settings/Utils.sys.mjs:435:34\nsync@resource://services-settings/RemoteSettingsClient.sys.mjs:658:42\nget/this._importingPromise<@resource://services-settings/RemoteSettingsClient.sys.mjs:496:28\n","nativeSavedFrame":{}}
+    - message = 
+    - name = 
+    - result = 2152071198
+    - stack = open@resource://gre/modules/ServiceRequest.sys.mjs:126:11|fetch/<@resource://services-settings/Utils.sys.mjs:273:15|fetch@resource://services-settings/Utils.sys.mjs:224:12|fetchLatestChanges@resource://services-settings/Utils.sys.mjs:435:34|sync@resource://services-settings/RemoteSettingsClient.sys.mjs:658:42|get/this._importingPromise<@resource://services-settings/RemoteSettingsClient.sys.mjs:496:28|
+  - prototype Object
+WARNING: At least one completion condition is taking too long to complete. Conditions: [{"name":"ContentParent: id=16349d600","state":{"remoteTypePrefix":"webIsolated"},"filename":"/builds/worker/checkouts/gecko/dom/ipc/ContentParent.cpp","lineNumber":3709,"stack":""}] Barrier: profile-before-change
+1773348704979	SessionStore	ERROR	SessionSaver write() rejected with error: Error: SessionFile is closed(resource:///modules/sessionstore/SessionFile.sys.mjs:424:29) JS Stack trace: write@SessionFile.sys.mjs:424:29
+write@SessionFile.sys.mjs:47:32
+_writeState@SessionSaver.sys.mjs:375:29
+_saveState@SessionSaver.sys.mjs:308:17
+_saveStateAsync@SessionSaver.sys.mjs:354:10
+saveStateAsyncWhenIdle@SessionSaver.sys.mjs:194:14
+requestIdleCallback/<@Timer.sys.mjs:180:15
+observe@AsyncShutdown.sys.mjs:570:17
+A content process crashed and MOZ_CRASHREPORTER_SHUTDOWN is set, shutting down
+[Parent 20118, IPC I/O Parent] WARNING: process 20128 exited on signal 15: file /builds/worker/checkouts/gecko/ipc/chromium/src/chrome/common/process_watcher_posix_sigchld.cc:160
